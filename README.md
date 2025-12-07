@@ -1,6 +1,6 @@
 # blood_link
 
-A new Flutter project.
+Bridging the gap between blood donors and recipients. A mobile platform for efficient blood donation management
 
 ## Getting Started
 
